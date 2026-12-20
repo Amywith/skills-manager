@@ -1,0 +1,4 @@
+interface:
+  display_name: "技能管理中心"
+  short_description: "分类盘点本地技能，检查重复与版本差异，打包并维护公开导航"
+  default_prompt: "用 $skills-manager 刷新本地技能清单，列出变化和需要处理的项目。"
